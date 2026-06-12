@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Arima+Madurai:wght@400;700&display=swap');
+
+/* ============================================================
+   STUDENTS CAN VIBE CODE THIS FILE
+   Prompt idea:
+   "Create CSS for a modern [business type] website.
+   Colors: [color 1], [color 2], [color 3].
+   Style: [3 adjectives].
+   Include a large header, cards, buttons, and an AI assistant section.
+   Only provide CSS."
+   ============================================================ */
+
+body {
+    font-family: 'Arima Madurai', cursive;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #222222;
+}
+
+header {
+    background: linear-gradient(180deg, #7aa8db 0%, #dcebf8 50%, #ffffff 100%);
+    color: #16324f;
+    padding: 50px 20px;
+    background-image: radial-gradient(circle at 15% 20%, rgba(130, 175, 218, 0.45) 0%, transparent 32%),
+                      radial-gradient(circle at 70% 12%, rgba(150, 186, 215, 0.38) 0%, transparent 30%),
+                      radial-gradient(circle at 85% 55%, rgba(160, 190, 212, 0.28) 0%, transparent 30%),
+                      radial-gradient(circle at 40% 70%, rgba(171, 201, 220, 0.2) 0%, transparent 28%);
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.logo {
+    width: 220px;
+    max-width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    padding: 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 56px;
+    color: #7dc2e9;
+}
+
+header p {
+    font-size: 24px;
+    color: #7dc2e9;
+}
+
+section {
+    max-width: 950px;
+    margin: 25px auto;
+    background: linear-gradient(180deg, #7aa8db 0%, #dcebf8 50%, #ffffff 100%);
+    background-image: radial-gradient(circle at 15% 20%, rgba(130, 175, 218, 0.35) 0%, transparent 32%),
+                      radial-gradient(circle at 70% 12%, rgba(150, 186, 215, 0.3) 0%, transparent 30%),
+                      radial-gradient(circle at 85% 55%, rgba(160, 190, 212, 0.2) 0%, transparent 30%),
+                      radial-gradient(circle at 40% 70%, rgba(171, 201, 220, 0.18) 0%, transparent 28%);
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(26, 63, 102, 0.08);
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: linear-gradient(180deg, #c5dcf3 0%, #e6f0f8 55%, #ffffff 100%);
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    min-width: 200px;
+    border: 1px solid rgba(131, 156, 183, 0.3);
+}
+
+.review-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.review-card img {
+    width: 90%;
+    max-width: 260px;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.review-card .rating {
+    margin-top: 10px;
+    font-size: 24px;
+    color: #f1c40f;
+}
+
+.review-carousel-wrapper {
+    position: relative;
+    margin-top: 30px;
+    overflow: visible;
+}
+
+.review-carousel {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 10px 0;
+    scroll-behavior: smooth;
+}
+
+.review-slide {
+    scroll-snap-align: center;
+    min-width: 320px;
+    max-width: 320px;
+    flex: 0 0 auto;
+    background: linear-gradient(180deg, #c8ddf4 0%, #edf3fb 60%, #ffffff 100%);
+    border: 1px solid rgba(131, 156, 183, 0.3);
+}
+
+.review-slide {
+    max-width: 320px;
+    flex: 0 0 auto;
+    background: linear-gradient(180deg, #c8ddf4 0%, #edf3fb 60%, #ffffff 100%);
+    border: 1px solid rgba(131, 156, 183, 0.3);
+    position: relative;
+    min-height: 430px;
+    padding-bottom: 40px;
+}
+.review-slide img {
+    width: 100%;
+    border-radius: 12px 12px 0 0;
+}
+
+.review-slide h3,
+.review-slide .location,
+.review-slide .review {
+    margin: 0 18px 12px 18px;
+}
+
+.review-slide .rating {
+    position: absolute;
+    bottom: 16px;
+    left: 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+}
+
+/* halfstar: render the last star as half-filled while matching plain text spacing */
+.review-slide .rating .halfstar {
+    font-size: 14px;
+    line-height: 1;
+    display: inline-block;
+    color: transparent;
+    background: linear-gradient(90deg, #000000 50%, #e0e0e0 50%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0;
+    padding: 0;
+}
+
+/* tweak vertical alignment so the half star lines up with plain-text stars */
+.review-slide .rating .halfstar {
+    vertical-align: baseline;
+    transform: translateY(1px);
+}
+
+/* nudge the half star a bit left to reduce gap from the fourth star */
+.review-slide .rating .halfstar {
+    margin-left: -3px;
+}
+
+.review-slide .rating {
+    color: #000000;
+    font-size: 14px;
+}
+
+.review-slide .rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 0;
+}
+
+.review-slide .rating .star,
+.review-slide .rating .halfstar,
+.review-slide .rating .rating-number {
+    font-size: 14px;
+    line-height: 1;
+}
+
+.review-slide .rating .star {
+    color: #000000;
+    display: inline-block;
+    margin: 0 1px 0 0;
+}
+
+.review-slide .rating .halfstar {
+    color: transparent;
+    display: inline-block;
+    background: linear-gradient(90deg, #000000 50%, #e0e0e0 50%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin: 0 1px 0 0;
+    vertical-align: middle;
+    transform: translateY(0);
+}
+
+.review-slide .rating .rating-number {
+    color: #000000;
+    margin-left: 4px;
+}
+
+.review-slide .location {
+    font-size: 14px;
+    color: #5b6f86;
+    margin-bottom: 6px;
+}
+
+.review-slide .age {
+    font-size: 13px;
+    color: #3c5a7d;
+    margin: 0 18px 12px 18px;
+    font-weight: 700;
+}
+
+.review-slide .review {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.review-carousel-wrapper .carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #16324f;
+    font-size: 26px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    line-height: 1;
+}
+
+.review-carousel-wrapper .carousel-btn.prev {
+    left: -20px;
+    z-index: 10;
+}
+
+.review-carousel-wrapper .carousel-btn.next {
+    right: -20px;
+    z-index: 10;
+}
+
+.review-carousel-wrapper .carousel-btn.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.review-carousel-wrapper .carousel-btn:hover {
+    background-color: #ffffff;
+}
+
+.ai-tool {
+    border: 3px solid #1f2937;
+    background: linear-gradient(180deg, #7aa8db 0%, #dcebf8 50%, #ffffff 100%);
+    background-image: radial-gradient(circle at 15% 20%, rgba(130, 175, 218, 0.45) 0%, transparent 32%),
+                      radial-gradient(circle at 70% 12%, rgba(150, 186, 215, 0.38) 0%, transparent 30%),
+                      radial-gradient(circle at 85% 55%, rgba(160, 190, 212, 0.28) 0%, transparent 30%),
+                      radial-gradient(circle at 40% 70%, rgba(171, 201, 220, 0.2) 0%, transparent 28%);
+}
+
+input {
+    width: 70%;
+    max-width: 550px;
+    padding: 12px;
+    font-size: 16px;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+}
+
+button {
+    padding: 12px 22px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background-color: #1f2937;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#responseBox {
+    margin-top: 20px;
+    background-color: #eeeeee;
+    padding: 18px;
+    border-radius: 10px;
+    min-height: 60px;
+    white-space: pre-wrap;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}

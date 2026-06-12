@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My AI Business Website</title>
+
+    <!-- This connects the CSS file to the website -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-inner">
+            <img src="Cavira_Camps-removebg-preview.png" alt="Cavira Camps logo" class="logo">
+            <div class="header-copy">
+                <h1>Cavira Camps</h1>
+                <p>Find Your Perfect Camp Adventure.</p>
+            </div>
+        </div>
+    </header>
+
+    <section class="about">
+        <h2>About Our Business</h2>
+
+        <p>
+            Cavira Camps is a website that helps families and students find the perfect camp
+            based on their interests, age, location, and budget. It connects users with summer
+            camps, sports camps, coding camps, art camps, and many other programs all in one
+            place, and also sells camping gear. Cavira Camps has a helpful, modern, and 
+            adventure-focused style that makes it easy for parents and students who want an 
+            easier way to compare camp options. Customers should care because it saves time, 
+            simplifies the search process, and helps them discover exciting opportunities they 
+            might never have considered.
+
+            
+            
+        </p>
+    </section>
+
+    <section class="services">
+        <h2>What We Do</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3> The webite has contact to many camps.</h3>
+                <p>Cavira Camps connects users with many camps, helping them quickly find and
+                   compare the best options for their interests.
+  </p>
+            </div>
+
+            <div class="card">
+                <h3>Great filtering system.</h3>
+                <p>Our filtering system helps users quickly find camps by age, location,
+                   interests, and budget.
+.</p>
+            </div>
+
+            <div class="card">
+                <h3>Cavira Coins</h3>
+                <p>Earn Cavira Coins every time you visit one of our partner camps, and save
+                   them up to unlock a free camp visit.
+.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="camps">
+        <h2>Camps</h2>
+
+        <div class="review-carousel-wrapper">
+            <button class="carousel-btn prev" aria-label="Previous camp">‹</button>
+
+            <div class="review-carousel" id="reviewCarousel">
+                <div class="review-slide card">
+                    <img src="images/image1.png" alt="Camp 1 image">
+                    <h3>Blue Forest Camp</h3>
+                    <p class="location">Lakeview, CA | Christian Camp</p>
+                    <p class="age">Ages 8–12</p>
+                    <p class="review">"Amazing cabins, friendly counselors, and unforgettable lake time!"</p>
+                    <div class="rating">★★★★★ <span class="rating-number">5.0</span></div>
+                </div>
+
+                <div class="review-slide card">
+                    <img src="images/image2.png" alt="Mountain Trail Camp image">
+                    <h3>Mountain Trail Camp</h3>
+                    <p class="location">Pine Ridge, CO | Summer Camp</p>
+                    <p class="age">All ages welcome</p>
+                    <p class="review">"The mountain trails were magical — great guides, stunning views, and memories that last."</p>
+                    <div class="rating">★★★★<span class="halfstar">★</span> <span class="rating-number">4.5</span></div>
+                </div>
+
+                <div class="review-slide card">
+                    <img src="images/image 3 again again.png" alt="Sunny Valley Art Camp image">
+                    <h3>Sunny Valley Art Camp</h3>
+                    <p class="location">Meadowbrook, OR | Art Camp</p>
+                    <p class="age">Ages 9–14</p>
+                    <p class="review">"An inspiring art camp full of color, creativity, and unforgettable art projects."</p>
+                    <div class="rating">★★★★★ <span class="rating-number">5.0</span></div>
+                </div>
+
+                <div class="review-slide card">
+                    <img src="images/image4.png" alt="CodeCraft Camp image">
+                    <h3>CodeCraft Camp</h3>
+                    <p class="location">Tech Valley, NY | Coding Camp</p>
+                    <p class="age">Ages 12–17</p>
+                    <p class="review">"Build real apps, learn coding basics, and collaborate with other young developers."</p>
+                    <div class="rating">★★★★<span class="halfstar">★</span> <span class="rating-number">4.5</span></div>
+                </div>
+
+                <div class="review-slide card">
+                    <img src="images/image 5.png" alt="Peak Performance Camp image">
+                    <h3>Peak Performance Camp</h3>
+                    <p class="location">Summit Grove, CO | Sports Camp</p>
+                    <p class="age">Ages 11–16</p>
+                    <p class="review">"Fast-paced training, team spirit, and coaching that helps every athlete improve."</p>
+                    <div class="rating">★★★★<span class="halfstar">★</span> <span class="rating-number">4.5</span></div>
+                </div>
+            </div>
+
+            <button class="carousel-btn next" aria-label="Next camp">›</button>
+        </div>
+    </section>
+
+    <section class="ai-tool">
+        <h2>Ask Our AI Assistant</h2>
+
+        <p>
+            Type a question below. Our AI assistant will help you choose the best option.
+        </p>
+
+        <input
+            id="userInput"
+            placeholder="Ask a question..."
+        >
+
+        <button onclick="askAI()">
+            Ask AI
+        </button>
+
+        <div id="responseBox">
+            AI responses will appear here.
+        </div>
+    </section>
+
+    <footer>
+        <p>Created by Caroline Cain</p>
+    </footer>
+
+    <!-- This connects the JavaScript file to the website -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
